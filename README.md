@@ -34,3 +34,7 @@ Unit tests for `AdditionService` were written before the implementation. They co
 1. Add a path and schemas to the OpenAPI file.
 2. Write a unit test for a new service, then implement the service.
 3. Implement the generated API interface and delegate to that service.
+
+## Releases
+
+- Release 1 : soustraction (POST /operations/subtraction) - ticket faniax/sample-rest#1
